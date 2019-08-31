@@ -1,7 +1,12 @@
 Welcome to the WeatherApplication wiki!
 
+
+***
+
 Done by,
+
 Avinash Ganguri (16293133) – User Interface, API Generation, Video
+
 Sri Sai Nikhil Kantipudi (16292907) – Validations, Routing, Document 
 
 ***
