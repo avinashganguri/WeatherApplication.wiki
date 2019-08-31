@@ -6,7 +6,10 @@ This is a project on _Angular CLI(version 8.3.2)_ which has two text fields that
 
 Also displays the hourly forecast for upto 12 hours in the city entered with time interval of 3 hours.
 
+
 Below are the screenshots to help you get better,
+
+
 
 **1.Home page for entering the State code and City name**
 
@@ -18,7 +21,7 @@ Below are the screenshots to help you get better,
 ![](https://github.com/avinashganguri/WeatherApplication/blob/master/images/2.png)
 
 
-**3. These are the files for User Interface _(HTML & CSS)_ **
+**3. These are the files for User Interface(HTML & CSS)**
 
 ![](https://github.com/avinashganguri/WeatherApplication/blob/master/images/3.png)
 
