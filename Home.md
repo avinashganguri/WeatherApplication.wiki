@@ -9,6 +9,6 @@ Also displays the hourly forecast for upto 12 hours in the city entered with tim
 Below are the screenshots to help you get better,
 
 **1.Home page for entering the State code and City name**
-
+![](https://github.com/avinashganguri/WeatherApplication/blob/master/images/1.png)
 
 
