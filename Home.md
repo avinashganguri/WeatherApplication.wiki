@@ -18,7 +18,7 @@ Below are the screenshots to help you get better,
 ![](https://github.com/avinashganguri/WeatherApplication/blob/master/images/2.png)
 
 
-**3. These are the files for User Interface_(HTML & CSS)_**
+**3. These are the files for User Interface _(HTML & CSS)_ **
 
 ![](https://github.com/avinashganguri/WeatherApplication/blob/master/images/3.png)
 
